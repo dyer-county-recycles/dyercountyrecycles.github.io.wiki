@@ -12,7 +12,8 @@ For example, "Acme's Recycling Inc." would become `acmes-recycling-inc.md`.
 
 The format for file creation is this:
     
-```---  
+```
+---  
 layout: center  
 title: Jet Core Metal  
 phone: 731-288-0882  
