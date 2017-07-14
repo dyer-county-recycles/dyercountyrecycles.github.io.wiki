@@ -37,3 +37,6 @@ It is very important that the `---` dashes stay where they are.  They tell the s
  * state - Will most likely be TN, but can be any valid state abbreviation.
  * zip - For completeness, we include the zip.
  * primary - Very important! This tells the system which page to categorize the center under. `metal` will add a center under the [Metal](https://dyercountyrecycles.org/metal/) page.
+ * categories - List all of the categories of recycleables that a center will accept, and they will be rendered onto the page.
+
+Any text entered below the bottom `---` line will be inserted as extra content. Add whatever may be relevant here, including operating hours, special instructions, or requirements to accept items.
