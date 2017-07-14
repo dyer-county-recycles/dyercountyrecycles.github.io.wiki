@@ -9,7 +9,7 @@ To add a new Center:
 For example, "Acme's Recycling Inc." would become `acmes-recycling-inc.md`.
 
 The format for file creation is this:
-    ---
+    ```---
     layout: center
     title: Jet Core Metal
     phone: 731-288-0882
@@ -21,4 +21,4 @@ The format for file creation is this:
     categories:
       metal
     ---
-    Monday to Friday 8:00am - 4:00pm
+    Monday to Friday 8:00am - 4:00pm```
