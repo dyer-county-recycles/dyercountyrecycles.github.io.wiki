@@ -10,7 +10,7 @@ For example, "Acme's Recycling Inc." would become `acmes-recycling-inc.md`.
 
 *****
 
-The format for file creation is this:
+The format for file creation is this: [Example](https://raw.githubusercontent.com/dyer-county-recycles/dyercountyrecycles.github.io/master/_centers/jet-core-metal.md)
     
 ```
 ---  
