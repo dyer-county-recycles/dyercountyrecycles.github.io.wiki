@@ -25,7 +25,8 @@ primary: metal
 categories:  
   metal  
 ---  
-Monday to Friday 8:00am - 4:00pm```
+Monday to Friday 8:00am - 4:00pm
+```
 
 It is very important that the `---` dashes stay where they are.  They tell the system where data ends and where the content body begins. Data can only exist between the two rows of dashes. Below is a description of what each datum is for:
  * layout - Should always be `center`, don't change this or things will break.
