@@ -26,3 +26,13 @@ categories:
   metal  
 ---  
 Monday to Friday 8:00am - 4:00pm```
+
+It is very important that the `---` dashes stay where they are.  They tell the system where data ends and where the content body begins. Data can only exist between the two rows of dashes. Below is a description of what each datum is for:
+ * layout - Should always be `center`, don't change this or things will break.
+ * title - The human readable title to be output on the page.
+ * phone - The phone number for the center. Use xxx-xxx-xxxx format to ensure mobile devices translate the links into usable numbers.
+ * address - The address for the center. Please be as accurate as possible so that Google can geolocate the place correctly.
+ * city - The city the center resides in.
+ * state - Will most likely be TN, but can be any valid state abbreviation.
+ * zip - For completeness, we include the zip.
+ * primary - Very important! This tells the system which page to categorize the center under. `metal` will add a center under the [Metal](https://dyercountyrecycles.org/metal/) page.
